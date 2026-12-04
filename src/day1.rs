@@ -1,9 +1,5 @@
-use std::arch::aarch64::int16x4_t;
-use std::collections::HashMap;
-use std::iter::Map;
-use utils::read_file;
-use crate::utils::utils;
 use crate::utils::utils::read_lines;
+use std::collections::HashMap;
 
 pub fn main() {
     let file = read_lines("input1_day1.txt").unwrap();
