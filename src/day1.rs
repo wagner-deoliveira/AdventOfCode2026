@@ -2,8 +2,8 @@ use crate::utils::utils::read_lines;
 use std::collections::HashMap;
 
 pub fn main() {
-    let file = read_lines("input1_day1.txt").unwrap();
-    let mut scores: HashMap<i32, i32> = HashMap::new();
+    let file: Vec<String> = read_lines("input_day1.txt").unwrap();
+    let mut scores = HashMap::new();
     for line in file {
         let l = line.parse().unwrap();
         if scores.contains_key(&l) {
