@@ -2,7 +2,7 @@ use crate::utils::utils::read_file;
 
 pub fn main() {
     let command_list: String = read_file("input_day2.txt").unwrap();
-    let mut command_list_vec: Vec<String> = command_list
+    let command_list_vec: Vec<String> = command_list
         .chars()
         .filter(|c| *c != '\n' && *c != '\r')
         .map(|s| s.to_string())
